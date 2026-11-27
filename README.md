@@ -1,5 +1,14 @@
-Villa 369 Version 2 starter website
+Villa 369 website – Property Gallery tab update
 
-Open index.html in a browser to preview. Upload index.html, styles.css, script.js and the assets folder to your GitHub Pages repository. The category tabs filter the four service cards. WhatsApp contact is +94 71 645 5902.
+Open index.html in a browser to preview.
+Upload index.html, styles.css, script.js and the complete assets folder to your GitHub Pages repository.
 
-Replace assets/villa369-hero.png with your final hero image later. Replace the temporary coloured service card panels with service photos when ready.
+Explore category tabs:
+- All
+- Property (19 property photo cards; each links to the full property gallery)
+- Food
+- Vehicles
+- Tours
+- Activities
+
+The original property gallery section, food menu, and WhatsApp contact (+94 71 645 5902) are retained.
